@@ -1,0 +1,38 @@
+/* Write your code here. */
+.gallery-app {
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.selected-image {
+  width: 80%;
+  max-width: 800px;
+  border-radius: 10px;
+}
+
+.heading {
+  font-family: 'Roboto';
+  font-size: 24px;
+  color: #1e293b;
+  margin-top: 16px;
+}
+
+.desc {
+  font-family: 'Roboto';
+  font-size: 16px;
+  color: #64748b;
+}
+
+.thumbnails-list {
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+  gap: 10px;
+  justify-content: center;
+}
